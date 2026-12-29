@@ -1,4 +1,6 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// Greyhook Ferry Hall — skip the night-shift dockers as the tide fog softens the ice.
+// A curling entry for best-curling-game-20261228-2125 (Node 22, standard library only):
+// the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
@@ -8,6 +10,8 @@
 // (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
 // in screenshots/ (the first by name is the cover) and run it.
 //
+// The sheet, house, both rinks' stones, brush trails, end, hammer and score are staged
+// for the judge in game/?shot=1..4; the four renders live in screenshots/ as JPEGs.
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
