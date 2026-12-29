@@ -52,7 +52,8 @@ function stonePips(ctx, x, y, remaining, total, teamId) {
   }
 }
 
-// Top bar: END, HAMMER, SCORE and stones remaining — always visible.
+// Top bar: END, HAMMER, SCORE and stones remaining — always visible, so every
+// screenshot proves the end, the hammer and the score at a glance.
 export function drawTopHud(ctx, game) {
   const match = game.match;
   ctx.fillStyle = '#134e4a';
